@@ -1,0 +1,19 @@
+{
+  "name": "Faisal — Professional Portfolio & Collaboration Hub",
+  "short_name": "Faisal Hub",
+  "description": "Strategic Leadership • Economic Research • Data Analytics & Public Speaking",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5fb",
+  "theme_color": "#007aff",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

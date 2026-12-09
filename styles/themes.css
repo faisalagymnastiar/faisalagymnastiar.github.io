@@ -1,0 +1,262 @@
+/* ==========================================================================
+   iOS 26 Liquid Glass — Theme Palettes & Light/Dark Material Variables
+   5 Pastel Palettes (Bloom/Sky, Rose Sunset, Mint, Lavender, Peach) × Light/Dark
+   ========================================================================== */
+
+:root,
+[data-mode="light"] {
+  color-scheme: light;
+
+  /* Default Palette: Sky / Bloom */
+  --bg-base: #f3f5fb;
+  --bg-grad-1: #dbeafe;
+  --bg-grad-2: #fce7f3;
+  --bg-grad-3: #e0e7ff;
+  --accent: #007aff;
+  --accent-secondary: #2563eb;
+  --accent-soft: rgba(0, 122, 255, 0.13);
+  --accent-glow: rgba(0, 122, 255, 0.34);
+  --accent-contrast: #ffffff;
+
+  /* Typography & Ink */
+  --text-primary: #0f172a;
+  --text-secondary: #374151;
+  --text-muted: #525d6f;
+
+  /* Layer 1: Base Bento Cards & Profile */
+  --glass-l1-bg: rgba(255, 255, 255, 0.56);
+  --glass-l1-bg-hover: rgba(255, 255, 255, 0.68);
+  --glass-l1-border: rgba(255, 255, 255, 0.78);
+  --glass-l1-highlight: rgba(255, 255, 255, 0.92);
+  --glass-l1-bottom-edge: rgba(255, 255, 255, 0.34);
+  --glass-l1-shadow:
+    0 14px 36px -12px rgba(15, 23, 42, 0.12),
+    0 4px 14px -4px rgba(15, 23, 42, 0.06);
+
+  /* Layer 2: Nested Inner Glass (Metrics, Skills, Timeline, Countdown, Testimoni) */
+  --glass-l2-bg: rgba(255, 255, 255, 0.66);
+  --glass-l2-bg-hover: rgba(255, 255, 255, 0.86);
+  --glass-l2-border: rgba(255, 255, 255, 0.88);
+  --glass-l2-highlight: rgba(255, 255, 255, 0.98);
+  --glass-l2-shadow: 0 6px 16px -6px rgba(15, 23, 42, 0.08);
+  --glass-l2-blur: 14px;
+
+  /* Layer 3: Floating Overlays (Dynamic Island, Theme Bar, Floating Dock, Modals, Studio) */
+  --glass-l3-bg: rgba(255, 255, 255, 0.82);
+  --glass-l3-border: rgba(255, 255, 255, 0.94);
+  --glass-l3-highlight: rgba(255, 255, 255, 1);
+  --glass-l3-shadow:
+    0 20px 44px -10px rgba(15, 23, 42, 0.18),
+    0 6px 16px -4px rgba(15, 23, 42, 0.08);
+  --glass-l3-blur: 32px;
+
+  /* Legacy alias variables for dynamic studio tuning */
+  --glass-bg: var(--glass-l1-bg);
+  --glass-bg-strong: var(--glass-l3-bg);
+  --glass-border: var(--glass-l1-border);
+  --glass-shadow: var(--glass-l1-shadow);
+  --glass-blur: 24px;
+  --glass-sat: 185%;
+  --card-radius: 26px;
+
+  /* Controls & Surfaces */
+  --control-bg: rgba(255, 255, 255, 0.76);
+  --control-bg-hover: #ffffff;
+  --control-border: rgba(15, 23, 42, 0.09);
+  --solid-surface: #ffffff;
+  --input-bg: #ffffff;
+  --input-border: rgba(15, 23, 42, 0.12);
+  --divider-line: rgba(15, 23, 42, 0.14);
+  --modal-scrim: rgba(15, 23, 42, 0.36);
+  --grabber-bg: rgba(15, 23, 42, 0.18);
+  --dock-pill-bg: #ffffff;
+  --dock-pill-shadow: 0 4px 14px rgba(15, 23, 42, 0.1);
+  --orb-opacity: 0.62;
+
+  /* Fonts & Semantic Colors */
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+  --ios-green: #34c759;
+  --ios-red: #ff3b30;
+  --ios-orange: #ff9500;
+  --spring-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --bounce-ease: cubic-bezier(0.34, 1.38, 0.64, 1);
+}
+
+/* Dark Liquid Glass Mode */
+[data-mode="dark"] {
+  color-scheme: dark;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Layer 1: Dark Translucent Base Glass */
+  --glass-l1-bg: rgba(15, 23, 42, 0.54);
+  --glass-l1-bg-hover: rgba(24, 34, 58, 0.68);
+  --glass-l1-border: rgba(255, 255, 255, 0.15);
+  --glass-l1-highlight: rgba(255, 255, 255, 0.24);
+  --glass-l1-bottom-edge: rgba(255, 255, 255, 0.08);
+  --glass-l1-shadow:
+    0 18px 42px -12px rgba(0, 0, 0, 0.56),
+    0 4px 16px -4px rgba(0, 0, 0, 0.36);
+
+  /* Layer 2: Nested Inner Glass */
+  --glass-l2-bg: rgba(30, 41, 59, 0.62);
+  --glass-l2-bg-hover: rgba(51, 65, 85, 0.78);
+  --glass-l2-border: rgba(255, 255, 255, 0.16);
+  --glass-l2-highlight: rgba(255, 255, 255, 0.28);
+  --glass-l2-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.44);
+
+  /* Layer 3: Floating Overlays */
+  --glass-l3-bg: rgba(15, 23, 42, 0.8);
+  --glass-l3-border: rgba(255, 255, 255, 0.22);
+  --glass-l3-highlight: rgba(255, 255, 255, 0.32);
+  --glass-l3-shadow:
+    0 24px 54px -12px rgba(0, 0, 0, 0.72),
+    0 6px 18px -4px rgba(0, 0, 0, 0.44);
+
+  --control-bg: rgba(30, 41, 59, 0.78);
+  --control-bg-hover: rgba(51, 65, 85, 0.92);
+  --control-border: rgba(255, 255, 255, 0.14);
+  --solid-surface: #1e293b;
+  --input-bg: rgba(15, 23, 42, 0.82);
+  --input-border: rgba(255, 255, 255, 0.16);
+  --divider-line: rgba(255, 255, 255, 0.16);
+  --modal-scrim: rgba(2, 6, 23, 0.66);
+  --grabber-bg: rgba(255, 255, 255, 0.24);
+  --dock-pill-bg: rgba(255, 255, 255, 0.14);
+  --dock-pill-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --orb-opacity: 0.44;
+}
+
+/* ==========================================================================
+   5 Pastel Palettes × Light & Dark Mode
+   1. bloom (Sky/Bloom)
+   2. rose (Rose Sunset)
+   3. mint (Mint)
+   4. lavender (Lavender)
+   5. peach (Peach)
+   ========================================================================== */
+
+[data-theme="bloom"][data-mode="light"],
+[data-palette="bloom"][data-mode="light"],
+[data-theme="bloom"]:not([data-mode]),
+[data-palette="bloom"]:not([data-mode]) {
+  --accent: #007aff;
+  --accent-secondary: #2563eb;
+  --accent-soft: rgba(0, 122, 255, 0.13);
+  --accent-glow: rgba(0, 122, 255, 0.34);
+  --bg-base: #f3f5fb;
+  --bg-grad-1: #dbeafe;
+  --bg-grad-2: #fce7f3;
+  --bg-grad-3: #e0e7ff;
+}
+
+[data-theme="bloom"][data-mode="dark"],
+[data-palette="bloom"][data-mode="dark"] {
+  --accent: #60a5fa;
+  --accent-secondary: #3b82f6;
+  --accent-soft: rgba(96, 165, 250, 0.2);
+  --accent-glow: rgba(59, 130, 246, 0.38);
+  --bg-base: #0b1120;
+  --bg-grad-1: #172554;
+  --bg-grad-2: #3b0764;
+  --bg-grad-3: #1e1b4b;
+}
+
+[data-theme="rose"][data-mode="light"],
+[data-palette="rose"][data-mode="light"] {
+  --accent: #e11d48;
+  --accent-secondary: #f43f5e;
+  --accent-soft: rgba(225, 29, 72, 0.12);
+  --accent-glow: rgba(225, 29, 72, 0.32);
+  --bg-base: #fdf4f6;
+  --bg-grad-1: #ffe4e6;
+  --bg-grad-2: #ffedd5;
+  --bg-grad-3: #fae8ff;
+}
+
+[data-theme="rose"][data-mode="dark"],
+[data-palette="rose"][data-mode="dark"] {
+  --accent: #fb7185;
+  --accent-secondary: #f43f5e;
+  --accent-soft: rgba(251, 113, 133, 0.2);
+  --accent-glow: rgba(244, 63, 94, 0.36);
+  --bg-base: #150b12;
+  --bg-grad-1: #4c0519;
+  --bg-grad-2: #431407;
+  --bg-grad-3: #3b0764;
+}
+
+[data-theme="mint"][data-mode="light"],
+[data-palette="mint"][data-mode="light"] {
+  --accent: #059669;
+  --accent-secondary: #10b981;
+  --accent-soft: rgba(5, 150, 105, 0.13);
+  --accent-glow: rgba(5, 150, 105, 0.32);
+  --bg-base: #f2fbf8;
+  --bg-grad-1: #d1fae5;
+  --bg-grad-2: #e0f2fe;
+  --bg-grad-3: #fef3c7;
+}
+
+[data-theme="mint"][data-mode="dark"],
+[data-palette="mint"][data-mode="dark"] {
+  --accent: #34d399;
+  --accent-secondary: #10b981;
+  --accent-soft: rgba(52, 211, 153, 0.2);
+  --accent-glow: rgba(16, 185, 129, 0.34);
+  --bg-base: #071512;
+  --bg-grad-1: #064e3b;
+  --bg-grad-2: #0c4a6e;
+  --bg-grad-3: #1e293b;
+}
+
+[data-theme="lavender"][data-mode="light"],
+[data-palette="lavender"][data-mode="light"] {
+  --accent: #7c3aed;
+  --accent-secondary: #8b5cf6;
+  --accent-soft: rgba(124, 58, 237, 0.13);
+  --accent-glow: rgba(124, 58, 237, 0.32);
+  --bg-base: #f6f4fc;
+  --bg-grad-1: #ede9fe;
+  --bg-grad-2: #fae8ff;
+  --bg-grad-3: #e0e7ff;
+}
+
+[data-theme="lavender"][data-mode="dark"],
+[data-palette="lavender"][data-mode="dark"] {
+  --accent: #a78bfa;
+  --accent-secondary: #8b5cf6;
+  --accent-soft: rgba(167, 139, 250, 0.2);
+  --accent-glow: rgba(139, 92, 246, 0.36);
+  --bg-base: #0f0b1a;
+  --bg-grad-1: #2e1065;
+  --bg-grad-2: #4a044e;
+  --bg-grad-3: #1e1b4b;
+}
+
+[data-theme="peach"][data-mode="light"],
+[data-palette="peach"][data-mode="light"] {
+  --accent: #ea580c;
+  --accent-secondary: #f97316;
+  --accent-soft: rgba(234, 88, 12, 0.13);
+  --accent-glow: rgba(234, 88, 12, 0.32);
+  --bg-base: #fdf6f2;
+  --bg-grad-1: #ffedd5;
+  --bg-grad-2: #fce7f3;
+  --bg-grad-3: #fef9c3;
+}
+
+[data-theme="peach"][data-mode="dark"],
+[data-palette="peach"][data-mode="dark"] {
+  --accent: #fb923c;
+  --accent-secondary: #f97316;
+  --accent-soft: rgba(251, 146, 60, 0.2);
+  --accent-glow: rgba(249, 115, 22, 0.36);
+  --bg-base: #170f09;
+  --bg-grad-1: #431407;
+  --bg-grad-2: #500724;
+  --bg-grad-3: #3f2e12;
+}
