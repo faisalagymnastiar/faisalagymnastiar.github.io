@@ -1,0 +1,315 @@
+{
+  "lang": "id",
+  "activeTab": "all",
+  "publicMode": true,
+  "updatedAt": 1796789663248,
+  "profile": {
+    "name": "Faisal Agymnastiar Rahmad Fradani",
+    "initials": "FA",
+    "role": "Regional Economics, Research & Leadership",
+    "bioId": "Mahasiswa Pembangunan Ekonomi Kewilayahan UGM",
+    "bioEn": "Regional Economic Development at UGM",
+    "statusText": "Open for Collaboration",
+    "linkedinUrl": "www.linkedin.com/in/faisalagym",
+    "avatarDataUrl": ""
+  },
+  "privacy": {
+    "showEmail": false,
+    "email": "",
+    "showPhone": false,
+    "phone": "",
+    "showVcf": false,
+    "recruiterPin": "1234",
+    "secretNote": "Terima kasih telah memverifikasi akses. Silakan ajukan jadwal diskusi atau unduh ringkasan CV melalui saluran kolaborasi resmi.",
+    "allowAvatarTapAdmin": false,
+    "adminPin": "",
+    "adminPinHash": "",
+    "adminPinLen": 0
+  },
+  "layout": {
+    "headerStyle": "side",
+    "avatarShape": "circle",
+    "dockPosition": "bottom",
+    "showIsland": true,
+    "showSearch": true
+  },
+  "appearance": {
+    "preset": "bloom",
+    "mode": "light",
+    "accent": "#007aff",
+    "bgBase": "#f3f5fb",
+    "bgGrad1": "#dbeafe",
+    "bgGrad2": "#fce7f3",
+    "bgGrad3": "#e0e7ff",
+    "blur": 24,
+    "radius": 26,
+    "fontFamily": "sf",
+    "useAppleEmoji": true,
+    "reducedMotion": false,
+    "wallpaperDataUrl": ""
+  },
+  "sheetsCsvUrl": "",
+  "tabs": [
+    {
+      "id": "all",
+      "label": "Semua",
+      "icon": "✨"
+    },
+    {
+      "id": "portofolio",
+      "label": "Portofolio",
+      "icon": "💼"
+    },
+    {
+      "id": "keahlian",
+      "label": "Keahlian",
+      "icon": "⚡"
+    },
+    {
+      "id": "kolaborasi",
+      "label": "Kolaborasi",
+      "icon": "🤝"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-announce",
+      "type": "countdown",
+      "size": "2x1",
+      "skin": "glass",
+      "emoji": "📣",
+      "svgIcon": "",
+      "logoUrl": "",
+      "photoUrl": "",
+      "badge": "OPEN",
+      "title": "Ketersediaan Sesi Speaker & Kolaborasi",
+      "sub": "Terbuka untuk undangan seminar, riset kebijakan, dan proyek strategis.",
+      "url": "",
+      "tabs": [
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": true,
+      "hidden": false,
+      "extra": "2026-12-31"
+    },
+    {
+      "id": "c-div-1",
+      "type": "divider",
+      "size": "full",
+      "skin": "glass",
+      "emoji": "✨",
+      "title": "Sorotan & Ringkasan",
+      "tabs": [
+        "portofolio",
+        "keahlian",
+        "kolaborasi"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "c-metrics",
+      "type": "metrics",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "🏆",
+      "badge": "Track Record",
+      "title": "Pencapaian & Ringkasan",
+      "sub": "",
+      "tabs": [
+        "portofolio"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false,
+      "metrics": [
+        {
+          "val": "20+",
+          "lbl": "Proyek & Riset"
+        },
+        {
+          "val": "15+",
+          "lbl": "Sesi Speaker"
+        },
+        {
+          "val": "3+ Thn",
+          "lbl": "Organisasi"
+        }
+      ]
+    },
+    {
+      "id": "c-story",
+      "type": "story",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "🎙️",
+      "badge": "UNGGULAN",
+      "title": "Profil & Topik Pembicara",
+      "sub": "Ketuk untuk membaca ringkasan keahlian dan topik diskusi.",
+      "tabs": [
+        "keahlian",
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false,
+      "extra": "Fokus utama meliputi analisis ekonomi terapan, perencanaan strategis organisasi, kepemimpinan muda, serta literasi data untuk pengambilan keputusan publik maupun bisnis."
+    },
+    {
+      "id": "c-timeline",
+      "type": "timeline",
+      "size": "1x2",
+      "skin": "glass",
+      "emoji": "🧭",
+      "badge": "Karir",
+      "title": "Pengalaman & Linimasa",
+      "sub": "",
+      "tabs": [
+        "portofolio"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false,
+      "extra": "2025 – Sekarang | Lead Economic Researcher | Strategic Policy Initiative\n2024 – 2025 | Strategic Operations Lead | Youth Leadership Forum\n2023 – 2024 | Data & Research Analyst | Applied Economics Lab"
+    },
+    {
+      "id": "c-skills",
+      "type": "skills",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "⚡",
+      "badge": "Expertise",
+      "title": "Fokus & Keahlian",
+      "sub": "",
+      "tabs": [
+        "keahlian"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false,
+      "extra": "Economic Analysis, Strategic Planning, Data & Econometrics, Public Speaking, Project Management"
+    },
+    {
+      "id": "c-linkedin",
+      "type": "link",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "💼",
+      "svgIcon": "linkedin",
+      "badge": "Utama",
+      "title": "LinkedIn",
+      "sub": "Jejaring profesional, publikasi & rekam jejak lengkap.",
+      "url": "https://linkedin.com",
+      "tabs": [
+        "portofolio",
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false
+    },
+    {
+      "id": "c-pin-vault",
+      "type": "pin_vault",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "🔐",
+      "badge": "PIN",
+      "title": "CV & Kontak Terbatas",
+      "sub": "Khusus rekruter & mitra terverifikasi (PIN).",
+      "tabs": [
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false
+    },
+    {
+      "id": "c-socials",
+      "type": "social_grid",
+      "size": "1x1",
+      "skin": "glass",
+      "emoji": "🌐",
+      "svgIcon": "",
+      "logoUrl": "",
+      "photoUrl": "",
+      "badge": "SOSMED",
+      "title": "Sosial Media",
+      "sub": "Terhubung langsung di kanal resmi.",
+      "url": "",
+      "tabs": [
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": true,
+      "hidden": false,
+      "socials": [
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "@faisalagym",
+          "url": "https://www.instagram.com/faisalagym?evlk=dHk3NmE0OGNnZmph",
+          "enabled": true
+        },
+        {
+          "id": "soc-tt",
+          "platform": "tiktok",
+          "label": "@faisalagym",
+          "url": "tiktok.com/@faisalagym",
+          "enabled": true
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "Faisal",
+          "url": "www.linkedin.com/in/faisalagym",
+          "enabled": true
+        },
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Faisal",
+          "url": "https://facebook.com",
+          "enabled": false
+        }
+      ],
+      "extra": ""
+    },
+    {
+      "id": "c-testimonial",
+      "type": "testimonial",
+      "size": "2x1",
+      "skin": "glass",
+      "emoji": "💬",
+      "badge": "Apresiasi",
+      "title": "Rekomendasi & Kolaborasi",
+      "sub": "",
+      "tabs": [
+        "portofolio",
+        "kolaborasi"
+      ],
+      "align": "left",
+      "iconPos": "top",
+      "shimmer": false,
+      "hidden": false,
+      "testimonials": [
+        {
+          "quote": "“Mampu menerjemahkan analisis data yang kompleks menjadi strategi yang tajam dan mudah dieksekusi oleh seluruh tim.”",
+          "author": "Rekan Kolaborasi Riset"
+        },
+        {
+          "quote": "“Pembawaan materi yang terstruktur, komunikatif, dan berdampak tinggi bagi peserta forum.”",
+          "author": "Penyelenggara Forum Nasional"
+        }
+      ]
+    }
+  ]
+}
